@@ -1,60 +1,83 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+<title>Advanced Form Example</title>
 </head>
+
 <body>
-    <form>
-        <!--radio buttons-->
-        <label for="gender">Gender</label><br>
-        <input id="gender" type="radio" name="gender" value="male">Male<br>
-        <input id="gender" type="radio" name="gender" value="female">Female<br>
-        <input id="gender" type="radio" name="gender" value="other">Other<br><br>
-        <!--checkboxes-->
-        <label for="pl">programming language</label>
-        <input id="pl" type="checkbox" name="program" value="html">html<br>
-        <input id="pl" type="checkbox" name="program" value="css">css<br>
-        <input id="pl" type="checkbox" name="program" value="js">javascript<br>
 
-        <!--dropdown-->
-        <label for="sports">Favorite Sport</label><br>
-        <select name="sports" id="sports">
->
-            <option value="cricket">cricket</option>
-            <option value="football">football</option>
-            <option value="hockey">hockey</option>
-            <option selected value="basketball">basketball </option>
-            <option value="tennis">tennis</option>
-        </select>
-          <br>
+<h1>Registration Form</h1>
 
-        <!--text area-->
-        <label for="description">Description</label><br>
-        <textarea id="des" rows="10" cols="80" name="desc"> the quick brown fox jumps over the lazy dog.</textarea>
-        <br>
-        <!--slider / range-->
-        <label for="si">Select Income</label><br>
-        <input type="range" name="si" id="si" min="15000" max="90000" name="income" value="20000" step="1000">
-        <output id="si-out">20000</output>
+<form>
 
-        
-        <br><br>
-        <input type="submit" value="register">
+<fieldset>
 
-        
-    </form>
-    <script>
-        let sliderInput =document.getElementById("si");
-        comsole.log("found ele:" ,sliderInput )
-        let slideroutput =document.getElementById("si-out");
-        sliderInput.addEventListener("input", ()=>{
-            slideroutput.textcontent = sliderInput.value
-        });
+<legend>Personal Information</legend>
 
+<label>Name:</label>
+<input type="text" placeholder="Enter your name">
 
-        </script>
-    
+<br><br>
+
+<label>Email:</label>
+<input type="email" placeholder="Enter your email">
+
+<br><br>
+
+<label>Gender:</label>
+
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+
+<br><br>
+
+<label>Hobbies:</label>
+
+<input type="checkbox"> Reading
+<input type="checkbox"> Sports
+<input type="checkbox"> Music
+
+<br><br>
+
+<label>Country:</label>
+
+<select>
+<option>Nepal</option>
+<option>India</option>
+<option>USA</option>
+</select>
+
+<br><br>
+
+<label>Message:</label>
+
+<textarea rows="4" cols="40"></textarea>
+
+<br><br>
+
+<label>Upload Photo:</label>
+<input type="file">
+
+<br><br>
+
+<label>Birth Date:</label>
+<input type="date">
+
+<br><br>
+
+<label>Favorite Color:</label>
+<input type="color">
+
+<br><br>
+
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+
+</fieldset>
+
+</form>
+
 </body>
 </html>
